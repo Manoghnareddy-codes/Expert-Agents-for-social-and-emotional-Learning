@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class Companion</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="/static/lexend.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <button id="home" class="brand">Class Companion</button>
+  <label class="pick"><span>Class</span><select id="cls"><option value="">None</option></select></label>
+  <button id="openPlan" class="planbtn" aria-expanded="false" aria-controls="plan">My plan <b id="count">0</b></button>
+</header>
+
+<main id="main">
+  <section id="start">
+    <h1>What is happening in your class?</h1>
+    <p class="lead">Describe it in your own words, or build a request below. You get activities you can run, and you can see where each one comes from.</p>
+    <form id="builder" class="builder">
+      <label>I want to work on <select id="bSkill"></select></label>
+      <label>with students aged <select id="bAge"><option>6-8</option><option selected>9-12</option><option>13-18</option></select></label>
+      <label>in <select id="bTime"><option value="">any length of time</option><option value="15">15 minutes or less</option><option value="30">30 minutes or less</option><option value="45">45 minutes or less</option></select></label>
+      <label>as <select id="bKind"><option value="one">single activities</option><option value="4">a 4 session programme</option><option value="6">a 6 session programme</option></select></label>
+      <button class="solid">Find activities</button>
+    </form>
+    <h2>Or start from one of these</h2>
+    <ul id="examples" class="examples"></ul>
+  </section>
+  <div id="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+</main>
+
+<aside id="plan" aria-label="My plan" hidden>
+  <div class="planhead"><h2>My plan</h2><button id="closePlan" class="quiet">Close</button></div>
+  <ol id="planList"></ol>
+  <p id="planEmpty">Nothing here yet. Use "Add to plan" on any activity and it stays here on this device.</p>
+  <div id="planActions" class="row" hidden><button id="copyPlan">Copy as text</button><button id="printPlan">Print</button><button id="clearPlan" class="quiet">Clear</button></div>
+</aside>
+
+<form id="ask" class="composer">
+  <div id="quick" class="row quick"></div>
+  <div class="bar"><textarea id="t" rows="1" maxlength="2000" aria-label="Your question" placeholder="Describe your class"></textarea><button id="send" class="solid">Ask</button></div>
+</form>
+<p id="toast" role="status"></p>
+</body>
+</html>
