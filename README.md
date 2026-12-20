@@ -22,15 +22,18 @@
 
 ## 🎬 Watch the video
 
-<div align="center">
+**▶️ Full explanation (88 seconds)**
 
-<a href="docs/videos/class-companion-explained.mp4"><img src="docs/videos/cover.jpg" alt="Play the video about Class Companion" width="640"></a>
+https://github.com/user-attachments/assets/35e9e9d9-4663-419e-bc3c-180769e66d07
 
-**[▶️ Full explanation (88 seconds)](docs/videos/class-companion-explained.mp4)** &nbsp;|&nbsp; **[⚡ Short version (25 seconds)](docs/videos/class-companion-short.mp4)**
+<details>
+<summary><b>⚡ Short version (25 seconds)</b></summary>
 
-Both have a voice-over and captions.
+https://github.com/user-attachments/assets/2b55a202-81a5-4a88-a77b-d308147533b1
 
-</div>
+</details>
+
+Both have a voice-over and captions. The files are in [`docs/videos`](docs/videos).
 
 ---
 
