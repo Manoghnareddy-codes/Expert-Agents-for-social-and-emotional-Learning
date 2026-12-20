@@ -12,9 +12,23 @@
 ![Kuzu](https://img.shields.io/badge/Kuzu-Graph_DB-F59E0B?style=for-the-badge)
 ![API key](https://img.shields.io/badge/API_key-optional-22C55E?style=for-the-badge)
 
-[🚀 Quick start](#-quick-start) · [📸 Screens](#-screens) · [🧠 How it works](#-how-it-works) · [🔑 AI key](#-add-an-ai-key-optional) · [📊 Results](#-results) · [🆘 Help](#-something-went-wrong)
+[🎬 Video](#-watch-the-video) · [🚀 Quick start](#-quick-start) · [📸 Screens](#-screens) · [🧠 How it works](#-how-it-works) · [🔑 AI key](#-add-an-ai-key-optional) · [📊 Results](#-results) · [🆘 Help](#-something-went-wrong)
 
 <img src="docs/home.jpg" alt="Start page of Class Companion" width="820">
+
+</div>
+
+---
+
+## 🎬 Watch the video
+
+<div align="center">
+
+<a href="docs/videos/class-companion-explained.mp4"><img src="docs/videos/cover.jpg" alt="Play the video about Class Companion" width="640"></a>
+
+**[▶️ Full explanation (88 seconds)](docs/videos/class-companion-explained.mp4)** &nbsp;|&nbsp; **[⚡ Short version (25 seconds)](docs/videos/class-companion-short.mp4)**
+
+Both have a voice-over and captions.
 
 </div>
 
