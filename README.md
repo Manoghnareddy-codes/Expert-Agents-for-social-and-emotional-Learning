@@ -56,7 +56,34 @@ cd Expert-Agents-for-social-and-emotional-Learning
 
 Open a terminal in that folder. You are in the right place if you can see `requirements.txt`.
 
-### 3️⃣ Run these commands, one line at a time
+### 3️⃣ Run one command
+
+| 🪟 Windows | 🍎 Mac / 🐧 Linux |
+|---|---|
+| `python run.py` | `python3 run.py` |
+
+That's all. The file `run.py` does the rest:
+
+| Step | What it does |
+|:-:|---|
+| 1 | Makes a private Python folder for this project (`.venv`) |
+| 2 | Installs the packages (takes a few minutes the first time) |
+| 3 | Creates your settings file `env.txt` |
+| 4 | Builds the graph databases |
+| 5 | Starts the app and opens 👉 **http://localhost:8000** |
+
+> [!TIP]
+> Press **Ctrl + C** in the terminal to stop the app. Next time, run the same command: it skips what is already done.
+
+| Extra | Command |
+|---|---|
+| 🔑 Test your AI key | `python run.py --check` |
+| ✅ Run the tests | `python run.py --test` |
+| 🗄️ Rebuild the databases after editing activities | `python run.py --rebuild` |
+| 🔌 Use another port | `python run.py --port 8001` |
+
+<details>
+<summary><b>🛠️ Prefer to do it by hand?</b></summary>
 
 <table>
 <tr><th>🪟 Windows</th><th>🍎 Mac / 🐧 Linux</th></tr>
@@ -88,12 +115,9 @@ python3 -m venv .venv
 | 3 | Creates the graph databases |
 | 4 | Starts the app. Wait for `Application startup complete` |
 
-### 4️⃣ Open the app
+Then open http://localhost:8000.
 
-Go to 👉 **http://localhost:8000**
-
-> [!TIP]
-> Press **Ctrl + C** in the terminal to stop the app. Next time you only need **line 4**.
+</details>
 
 ---
 
@@ -158,6 +182,7 @@ The knowledge graph links **36 activities**, **15 skills**, **11 teaching styles
 
 | File | What it does |
 |---|---|
+| `run.py` | Sets up and starts everything |
 | `sel_agent/workflow.py` | The whole flow. **Read this first** |
 | `sel_agent/agents/` | Profiler, Researcher, Recommender, Writer and Verifier |
 | `sel_agent/safety.py` | Stops and hands over to a person |
@@ -178,12 +203,12 @@ The knowledge graph links **36 activities**, **15 skills**, **11 teaching styles
 
 The app works without a key. With one, it understands free text better. It supports **Gemini, Groq, Grok, OpenAI, OpenRouter, Anthropic** and local **Ollama**.
 
-1. Copy `env.example.txt` and name the copy `env.txt`.
+1. Open `env.txt`. `run.py` creates it for you. If it is missing, copy `env.example.txt` and name the copy `env.txt`.
 2. Paste your key after the `=` sign, for example after `GEMINI_API_KEY=`.
 3. Test it, then restart the app:
 
-```powershell
-.venv\Scripts\python -m sel_agent.check_llm
+```bash
+python run.py --check
 ```
 
 With several keys, the app switches to the next one when a provider fails.
@@ -290,13 +315,13 @@ docker run -p 8000:8000 --env-file env.txt class-companion
 
 | Message | Fix |
 |---|---|
-| `python` is not recognized | Install Python again and tick "Add python.exe to PATH", or write `py` instead of `python` in the first command |
-| `Could not open requirements file` | You are in the wrong folder. Go into the folder that contains `requirements.txt` |
-| `No module named ...` | Run the second command of step 3 again |
-| `No matching distribution found for kuzu` | Your Python version is too old or too new. Install Python 3.12 or 3.13, delete the `.venv` folder and repeat step 3 |
-| Port 8000 is already in use | Add `--port 8001` to the start command and open http://localhost:8001 |
+| `python` is not recognized | Install Python again and tick "Add python.exe to PATH", or write `py run.py` instead |
+| `can't open file 'run.py'` | You are in the wrong folder. Go into the folder that contains `run.py` |
+| `No module named ...` | Delete the `.venv` folder and run `run.py` again |
+| `No matching distribution found for kuzu` | Your Python version is too old or too new. Install Python 3.12 or 3.13, delete the `.venv` folder and run `run.py` again |
+| Port 8000 is already in use | `run.py` picks the next free port by itself. Open the address that it shows |
 | The first start seems stuck | It is downloading the model. Check your internet connection and wait |
-| Database error after editing activities | Stop the app, run the third command of step 3 again, then start the app |
+| Database error after editing activities | Stop the app and run `python run.py --rebuild` |
 
 ---
 
