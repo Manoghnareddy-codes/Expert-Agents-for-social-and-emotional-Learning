@@ -148,6 +148,8 @@ Then open http://localhost:8000.
 
 ## 🧠 How it works
 
+> 📘 **New here?** Read the [full explanation](docs/README.md): user flow, how to use it, and exactly where AI works.
+
 ```mermaid
 flowchart TD
     T([👩‍🏫 Teacher asks]) --> S{🛟 Safety gate}
