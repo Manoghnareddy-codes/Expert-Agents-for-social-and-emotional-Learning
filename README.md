@@ -22,14 +22,14 @@
 
 ## 🎬 Watch the video
 
-**▶️ Full explanation (88 seconds)**
+**▶️ Full explanation (99 seconds)**
 
-https://github.com/user-attachments/assets/35e9e9d9-4663-419e-bc3c-180769e66d07
+https://github.com/user-attachments/assets/023932c7-e636-4be5-9daa-949ee8c3c91d
 
 <details>
 <summary><b>⚡ Short version (25 seconds)</b></summary>
 
-https://github.com/user-attachments/assets/2b55a202-81a5-4a88-a77b-d308147533b1
+https://github.com/user-attachments/assets/3a82dcab-634f-431a-83ea-9aad931a9f49
 
 </details>
 
