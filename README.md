@@ -92,6 +92,22 @@ That's all. The file `run.py` does the rest:
 > [!TIP]
 > Press **Ctrl + C** in the terminal to stop the app. Next time, run the same command: it skips what is already done.
 
+#### 🪟 Windows with Python 3.14 (or more than one Python)
+
+`python run.py` stops if your main Python is 3.14. Install 3.13 next to it, once:
+
+```powershell
+py install 3.13
+```
+
+Then use this command to start the app, every time:
+
+```powershell
+py -3.13 run.py
+```
+
+Setup only happens the first time. After that, the same command just starts the app. Keep the window open while you use it.
+
 | Extra | Command |
 |---|---|
 | 🔑 Test your AI key | `python run.py --check` |
