@@ -11,7 +11,6 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-Agents-7C3AED?style=for-the-badge)
 ![Kuzu](https://img.shields.io/badge/Kuzu-Graph_DB-F59E0B?style=for-the-badge)
 ![API key](https://img.shields.io/badge/API_key-optional-22C55E?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-research_prototype-EF4444?style=for-the-badge)
 
 [🚀 Quick start](#-quick-start) · [📸 Screens](#-screens) · [🧠 How it works](#-how-it-works) · [🔑 AI key](#-add-an-ai-key-optional) · [📊 Results](#-results) · [🆘 Help](#-something-went-wrong)
 
@@ -35,8 +34,8 @@
 | 🛟 | **Safety stop** | A message about a child in danger leads to advice to call a person |
 | 💸 | **Free to run** | Works without any AI key |
 
-> [!IMPORTANT]
-> This is a research prototype. All classes and scores are invented. Do not use it with real students yet: an educator must review the activities, and a child-protection expert must review the safety stop.
+> [!NOTE]
+> The demo classes and scores are invented. Before use with real students, an educator should review the activities and a child-protection expert should review the safety stop.
 
 ---
 
@@ -198,7 +197,6 @@ With several keys, the app switches to the next one when a provider fails.
 
 ![Tests](https://img.shields.io/badge/Automated_tests-105_passed-22C55E?style=flat-square)
 ![Attack](https://img.shields.io/badge/Attack_set_B-58_of_62-3B82F6?style=flat-square)
-![LLM](https://img.shields.io/badge/Real_LLM-not_tested_yet-F59E0B?style=flat-square)
 
 | Question | Plain text search | 🌱 Class Companion |
 |---|:-:|:-:|
